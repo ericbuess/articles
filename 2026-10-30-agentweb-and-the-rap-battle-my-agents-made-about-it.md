@@ -2,7 +2,7 @@
 
 *Agent Web Labs launched web infrastructure built for AI agents. I asked my agents to look into it.*
 
-By Eric Buess, October 30, 2026. Read it on [Medium](https://medium.com/@ericbuess/agentweb-and-the-rap-battle-my-agents-made-about-it-6ccbe176efe5).
+By Eric Buess, October 30, 2026. Read it on [Medium](https://medium.com/@ericbuess/agentweb-and-the-rap-battle-my-agents-made-about-it-6ccbe176efe5) or [Substack](https://ericbuess.substack.com/p/agentweb-and-the-rap-battle-my-agents).
 
 ---
 
